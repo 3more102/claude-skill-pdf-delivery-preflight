@@ -1,0 +1,62 @@
+{
+  "expected_pages": 5,
+  "actual_pages": 5,
+  "pages": [
+    {
+      "page": 1,
+      "file": "page-001.ppm",
+      "width": 1000,
+      "height": 667,
+      "nonwhite_pixels": 9684,
+      "strong_pixels": 9139,
+      "nonwhite_fraction": 0.01451874,
+      "strong_fraction": 0.01370165,
+      "status": "VISIBLE"
+    },
+    {
+      "page": 2,
+      "file": "page-002.ppm",
+      "width": 1000,
+      "height": 667,
+      "nonwhite_pixels": 189712,
+      "strong_pixels": 189712,
+      "nonwhite_fraction": 0.28442579,
+      "strong_fraction": 0.28442579,
+      "status": "VISIBLE"
+    },
+    {
+      "page": 3,
+      "file": "page-003.ppm",
+      "width": 1000,
+      "height": 667,
+      "nonwhite_pixels": 0,
+      "strong_pixels": 0,
+      "nonwhite_fraction": 0.0,
+      "strong_fraction": 0.0,
+      "status": "BLANK_RENDER"
+    },
+    {
+      "page": 4,
+      "file": "page-004.ppm",
+      "width": 1000,
+      "height": 667,
+      "nonwhite_pixels": 177489,
+      "strong_pixels": 0,
+      "nonwhite_fraction": 0.26610045,
+      "strong_fraction": 0.0,
+      "status": "REVIEW_SPARSE_OR_FAINT"
+    },
+    {
+      "page": 5,
+      "file": "page-005.ppm",
+      "width": 1000,
+      "height": 667,
+      "nonwhite_pixels": 12,
+      "strong_pixels": 12,
+      "nonwhite_fraction": 1.799e-05,
+      "strong_fraction": 1.799e-05,
+      "status": "REVIEW_SPARSE_OR_FAINT"
+    }
+  ],
+  "status": "BLANK_RENDER"
+}

@@ -1,0 +1,25 @@
+test_blank_and_review_combined (test_cli.TestCLI.test_blank_and_review_combined) ... ok
+test_blank_only (test_cli.TestCLI.test_blank_only) ... ok
+test_count_too_high (test_cli.TestCLI.test_count_too_high) ... ok
+test_count_too_low (test_cli.TestCLI.test_count_too_low) ... ok
+test_faint_only (test_cli.TestCLI.test_faint_only) ... ok
+test_large_expected (test_cli.TestCLI.test_large_expected) ... ok
+test_malformed_pdf_header_kept (test_cli.TestCLI.test_malformed_pdf_header_kept) ... ok
+test_missing_parent (test_cli.TestCLI.test_missing_parent) ... ok
+test_missing_pdf (test_cli.TestCLI.test_missing_pdf) ... ok
+test_no_overwrite (test_cli.TestCLI.test_no_overwrite) ... ok
+test_non_pdf (test_cli.TestCLI.test_non_pdf) ... ok
+test_oversized_file (test_cli.TestCLI.test_oversized_file) ... ok
+test_repeat_reproducible (test_cli.TestCLI.test_repeat_reproducible) ... ok
+test_symlink_refused (test_cli.TestCLI.test_symlink_refused) ... ok
+test_too_many_actual_pages (test_cli.TestCLI.test_too_many_actual_pages) ... ok
+test_visible_text_free_vector_and_raster (test_cli.TestCLI.test_visible_text_free_vector_and_raster) ... ok
+test_zero_expected (test_cli.TestCLI.test_zero_expected) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.656s
+
+OK
+
+Verified locally: Python 3.12.16
+pdftoppm version 26.05.0
